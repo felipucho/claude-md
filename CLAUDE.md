@@ -92,11 +92,8 @@ Parked. A = `~/.agents/skills/<n>/SKILL.md`, O = `~/.claude/skills-off/<n>/SKILL
 - Coding task (write, fix, refactor, pick deps): load `ponytail` once per session, before coding, on top of the task skill.
 - Browser navigation: `playwright-cli` by default, also for sites where he is signed in (`attach --cdp=chrome`, needs "Allow remote debugging" on in `chrome://inspect/#remote-debugging`). Browser pane (`mcp__Claude_Browser__*`) only as fallback.
 - No screenshots to navigate or verify: read the accessibility tree (`playwright-cli snapshot`/`find`, `agent-desktop snapshot`/`find`). Screenshot only when he asks or the result itself is visual (design, GIF).
-- Desktop GUI automation (any native app: click, type, read UI, menus, windows, clipboard, notifications): `agent-desktop` skill + CLI by default; computer-use MCP only as fallback. Headless by default; cursor overlay only if he asks (~2x slower). One global lease: no parallel actions.
-  - Missing CLI: `npm install -g agent-desktop`, then `agent-desktop status`.
-  - Missing skill: `npx skills add vercel-labs/agent-desktop --skill agent-desktop --skill agent-desktop-windows -g -y`, then merge the Windows SKILL.md and `references/` into `agent-desktop` and remove the Windows skill. `npx skills update` undoes the merge.
-  - Overlay: the renderer checks the exe name. Copy `%APPDATA%\npm\node_modules\agent-desktop\bin\agent-desktop-win32-x64.exe` to `agent-desktop.exe` in that folder (redo after every npm reinstall).
-- Voice / TTS: ElevenLabs via skill `text-to-speech` (elevenlabs/skills). Key in user env `ELEVENLABS_API_KEY` (read it with `[Environment]::GetEnvironmentVariable(..., "User")`; never print it). His defaults: voice Mauricio `94zOad0g7T7K4oa7zhDq` (latam), `eleven_v4`, stability 0.4, similarity 0.8; direct tone with audio tags (e.g. `[confident]`, `[smiling]` on the closing line). Before generating, check his latest item in `/v1/history` in case he changed them.
+- Desktop GUI automation (any native app: click, type, read UI, menus, windows, clipboard, notifications): `agent-desktop` skill + CLI by default; computer-use MCP only as fallback. Headless by default; cursor overlay only if he asks (~2x slower). One global lease: no parallel actions. Install, skill merge, overlay: `~/.claude/docs/herramientas.md`.
+- Voice / TTS: ElevenLabs via skill `text-to-speech`. Before generating, read his defaults and key handling in `~/.claude/docs/herramientas.md`.
 - Skill already loaded this session: don't reload it.
 - No skill fits: say so, then work.
 
