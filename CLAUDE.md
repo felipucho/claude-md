@@ -74,6 +74,7 @@ Parked. A = `~/.agents/skills/<n>/SKILL.md`, O = `~/.claude/skills-off/<n>/SKILL
 | Design tokens / design system | A `design-system` |
 | Redesign existing UI | A `redesign-existing-projects` |
 | UI audit, a11y, UX review | A `web-design-guidelines`, `accessibility`, `ui-taste`, `ui-ux-pro-max` |
+| UI looks AI-made / vibecoded | A `unslop` (look: color, type, spacing, icons, motion; web), `unslop-anything` (UX and native feel, mobile + web: review, treat, scan) |
 | iOS feel, Liquid Glass, spring gestures | O `apple-design-liquid-glass` |
 | HTML prototype / dashboard | A `web-design-engineer`; multi-component with state: O `web-artifacts-builder` |
 | React / Next.js perf | A `vercel-react-best-practices` |
