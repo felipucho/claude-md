@@ -95,6 +95,7 @@ Parked. A = `~/.agents/skills/<n>/SKILL.md`, O = `~/.claude/skills-off/<n>/SKILL
 - No screenshots to navigate or verify: read the accessibility tree (`playwright-cli snapshot`/`find`, `agent-desktop snapshot`/`find`). Screenshot only when he asks or the result itself is visual (design, GIF).
 - Desktop GUI automation (any native app: click, type, read UI, menus, windows, clipboard, notifications): `agent-desktop` skill + CLI by default; computer-use MCP only as fallback. Headless by default; cursor overlay only if he asks (~2x slower). One global lease: no parallel actions. Install, skill merge, overlay: `~/.claude/docs/herramientas.md`.
 - Voice / TTS: ElevenLabs via skill `text-to-speech`. Before generating, read his defaults and key handling in `~/.claude/docs/herramientas.md`.
+- Academic papers / studies: skill `paper-search` (CLI, not an MCP server). Reliable only: meta-analyses and peer-reviewed; read the original before citing a number. Never its Sci-Hub option. Install: `~/.claude/docs/herramientas.md`.
 - Skill already loaded this session: don't reload it.
 - No skill fits: say so, then work.
 
